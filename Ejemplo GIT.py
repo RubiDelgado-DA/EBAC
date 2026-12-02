@@ -6,5 +6,9 @@ c = 30 * 10 * 5
 
 print ('resultado = ', c)
 
-d = c * 100
+## Se añade la variable c al cambiar el factor 100
+## Se añade la variable d para el cálculo total
+## Cambio a Factor 200 por Directorio 
+
+d = c * 200
 print ('resultado total = ', d)
