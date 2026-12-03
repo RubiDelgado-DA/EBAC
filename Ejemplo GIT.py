@@ -10,9 +10,7 @@ print ('resultado = ', c)
 ## Se añade la variable d para el cálculo total
 ## Cambio a Factor 200 por Directorio 
 ## Inclusión de variable e para cálculos adicionales
+## Eliminación de variable e del código
 
 d = c * 200
 print ('resultado total = ', d)
-
-e = d / 4
-print ('resultado adicional = ', e)
