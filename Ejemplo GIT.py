@@ -2,7 +2,8 @@
 
 a = 10
 b = 30
-c = 30 * 10 * 5
+e = 1.1
+c = 30 * 10 * 5 / e
 
 print ('resultado = ', c)
 
@@ -11,6 +12,7 @@ print ('resultado = ', c)
 ## Cambio a Factor 200 por Directorio 
 ## Inclusión de variable e para cálculos adicionales
 ## Eliminación de variable e del código
+## Agregamos la variable e
 
 d = c * 200
 print ('resultado total = ', d)
