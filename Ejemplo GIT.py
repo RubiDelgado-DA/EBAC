@@ -3,8 +3,8 @@
 a = 10
 b = 30
 e = 1.1
-f = 5
-c = 30 * 10 * 5 / e * (1 + f/100)
+f = 4
+c = 30 * 10 * 5 / e * (1 + f/10)
 
 print ('resultado = ', c)
 
@@ -15,6 +15,7 @@ print ('resultado = ', c)
 ## Eliminación de variable e del código
 ## Agregamos la variable e
 ## Incluimos la variable f en el código del cálculo
+## Ajustamos el cálculo con un factor diferente de f
 
 d = c * 200
 print ('resultado total = ', d)
